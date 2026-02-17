@@ -14,6 +14,7 @@ export default defineConfig({
     globals: true,
     environment: "jsdom",
     include: ["packages/**/*.test.ts", "packages/**/*.test.tsx"],
+    exclude: ["packages/svelte/**", "node_modules"],
     coverage: {
       provider: "v8",
       reporter: ["text", "json", "html"],
